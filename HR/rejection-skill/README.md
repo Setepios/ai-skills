@@ -4,7 +4,7 @@ A Claude skill that drafts personal rejection letters for job candidates. Each l
 
 The recruiter makes the decision and sends the letter. The skill only writes the draft.
 
-The skill comes in two versions with the same rules: [English](en/candidate-rejection/SKILL.md) and [Russian](ru/candidate-rejection/SKILL.md). Either one can write letters in other languages. If you don't name a language, it uses the language of your correspondence with the candidate, then the language of the job posting.
+The skill is multilingual. Tell it which language to use, for example "write the letter in Spanish". If you don't name one, it uses the language of your correspondence with the candidate, then the language of the job posting.
 
 ## What it does
 
@@ -25,11 +25,9 @@ The skill comes in two versions with the same rules: [English](en/candidate-reje
 
 ## Installation
 
-Install **one** version, `en` or `ru`. Both use the name `candidate-rejection`, so they would clash if installed together.
-
 **Claude app**
 
-1. Download this repository and zip the `candidate-rejection` folder from `en` or `ru`.
+1. Download this repository and zip the `candidate-rejection` folder from `HR/rejection-skill`.
 2. In Claude, go to **Customize > Skills**, add a skill and choose to upload it.
 3. Select the zip file.
 
@@ -41,7 +39,7 @@ From the root of this repository, copy the folder into your personal skills dire
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r HR/rejection-skill/en/candidate-rejection ~/.claude/skills/
+cp -r HR/rejection-skill/candidate-rejection ~/.claude/skills/
 ```
 
 To use it in one project only, copy it to `.claude/skills/` inside that project.
@@ -63,8 +61,7 @@ You get the letter, the fact-and-source table and any open questions, such as wh
 ## Folder layout
 
 ```
-en/candidate-rejection/SKILL.md   the skill in English
-ru/candidate-rejection/SKILL.md   the skill in Russian
+candidate-rejection/SKILL.md      the skill
 docs/usage.md                     usage guide
 docs/examples.md                  sample letters
 CHANGELOG.md

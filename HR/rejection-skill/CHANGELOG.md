@@ -9,4 +9,5 @@ First public version.
 - Asks the recruiter when interviewers sharply disagree on the topic behind the rejection
 - Refuses to write a letter when the reason is discriminatory or hidden from the candidate
 - Leaves sending to the recruiter
-- English and Russian versions of the skill, with English documentation
+- Multilingual: writes the letter in the language you name
+- English documentation

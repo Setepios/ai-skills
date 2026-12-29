@@ -26,7 +26,7 @@ The skill takes what it can from your message and files. The name is usually in 
 
 - Two or three past letters to use as a reference
 - Your sent mail, if email is connected and you agree to it being read. Mass templates are ignored, and facts about other candidates are never reused.
-- The language of the letter
+- The language of the letter. The skill is multilingual, so just name the one you need.
 
 ## Example requests
 
