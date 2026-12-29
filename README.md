@@ -6,7 +6,7 @@ Skills for Claude, grouped by area of work.
 
 | Skill | What it does |
 |---|---|
-| [Rejection Skill](HR/rejection-skill/) | Drafts personal rejection letters that tell job candidates the actual reason in any language you choose |
+| [Rejection Skill](HR/rejection-skill/) | Drafts personal rejection letters that tell job candidates the actual reason, in any language you choose |
 
 ## License
 
